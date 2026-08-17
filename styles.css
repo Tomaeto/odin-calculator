@@ -1,7 +1,32 @@
+* {
+    font-family:'Roboto', sans-serif;
+}
 
 button {
     width: 100px;
     height: 100px;
+    border: 1px black solid;
+    border-radius: 10px;
+    background-color:aliceblue;
+    font-size: 20px;
+
+}
+
+button:hover {
+    background-color: rgba(240, 248, 255, 0.85);
+}
+button:active {
+    background-color: rgba(240, 248, 255, 0.5);
+}
+
+#clearBtn {
+    background-color:lightcoral;
+}
+#clearBtn:hover {
+    background-color: rgba(240, 128, 128, 0.8);
+}
+#clearBtn:active {
+    background-color: rgba(240, 128, 128, 0.5);
 }
 
 .display {
@@ -9,14 +34,17 @@ button {
     background-color: aliceblue;
     flex-direction: column;
     align-items: flex-end;
-    
+    border-radius: 15px;
+    border: 2px black solid;
+    padding-right: 10px;
+
 }
 .lastInput {
     min-height: 32px;
     font-size: 20px;
 }
 .currentInput {
-    min-height: 64px;
+    min-height: 50px;
     font-size: 40px;
 }
 
@@ -28,7 +56,7 @@ button {
     border-radius: 15px;
     padding: 20px;
     justify-self: center;
-    background-color: gray;
+    background-color: lightgray;
 }
 
 .buttonsGrid {
