@@ -6,11 +6,18 @@ button {
 
 .display {
     display: flex;
+    background-color: aliceblue;
     flex-direction: column;
     align-items: flex-end;
-    justify-content: flex-end;
-    height: 50px;
-    background-color: aliceblue;
+    
+}
+.lastInput {
+    min-height: 32px;
+    font-size: 20px;
+}
+.currentInput {
+    min-height: 64px;
+    font-size: 40px;
 }
 
 .calculator {
