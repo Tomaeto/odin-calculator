@@ -56,7 +56,7 @@ button:active {
     border-radius: 15px;
     padding: 20px;
     justify-self: center;
-    background-color: lightgray;
+    background-color: lightslategray;
 }
 
 .buttonsGrid {
