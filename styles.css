@@ -1,0 +1,32 @@
+
+button {
+    width: 100px;
+    height: 100px;
+}
+
+.display {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+    height: 50px;
+    background-color: aliceblue;
+}
+
+.calculator {
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    border: 2px solid;
+    border-radius: 15px;
+    padding: 20px;
+    justify-self: center;
+    background-color: gray;
+}
+
+.buttonsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+    padding-top: 1em;
+}
