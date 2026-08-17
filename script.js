@@ -50,7 +50,7 @@ function updateOperator(op) {
 }
 
 function evaluate() {
-    if (operator == null) return;
+    if (operator == null || resetCurrent == true) return;
     operandY = Number(currentInput.innerText);
     result = operate(operator, operandX, operandY);
     if (result == null) return;
